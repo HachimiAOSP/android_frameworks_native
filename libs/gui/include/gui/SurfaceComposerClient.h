@@ -453,6 +453,9 @@ public:
 
     static const std::string kEmpty;
     static sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
+                                            bool optimizeForPower, const std::string& uniqueId,
+                                            uid_t ownerUid, float requestedRefreshRate);
+    static sp<IBinder> createVirtualDisplay(const std::string& displayName, bool isSecure,
                                             bool optimizeForPower = true,
                                             const std::string& uniqueId = kEmpty,
                                             uid_t ownerUid = gui::Uid::INVALID.val(),
